@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
+import { useTheme } from "../hooks/useTheme";
 
 export const SpaceBackground = () => {
     const [init, setInit] = useState(false);
@@ -86,7 +87,9 @@ export const SpaceBackground = () => {
         [],
     );
 
-    if (init) {
+    const { theme } = useTheme();
+
+    if (init && theme === 'dark') {
         return (
             <Particles
                 id="tsparticles"

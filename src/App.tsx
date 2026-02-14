@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { SpaceBackground } from './components/SpaceBackground';
-import { useTheme } from './hooks/useTheme';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Experience from './components/Experience';
@@ -10,7 +9,6 @@ import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
 
 function App() {
-    useTheme(); // Initialize theme
     const [isContactOpen, setIsContactOpen] = useState(false);
 
     return (
